@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>روابط التواصل والدفع</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #0f172a, #1e293b);
+            color: #ffffff;
+            margin: 0;
+            padding: 20px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+        }
+        .container {
+            width: 100%;
+            max-width: 400px;
+            text-align: center;
+            background: rgba(255, 255, 255, 0.05);
+            padding: 30px;
+            border-radius: 20px;
+            backdrop-filter: blur(12px);
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+        h1 {
+            margin-bottom: 8px;
+            font-size: 22px;
+            color: #38bdf8;
+        }
+        p {
+            color: #94a3b8;
+            margin-bottom: 25px;
+            font-size: 13px;
+        }
+        .link-btn {
+            display: block;
+            background: #ffffff;
+            color: #0f172a;
+            text-decoration: none;
+            padding: 14px;
+            margin: 12px 0;
+            border-radius: 12px;
+            font-weight: bold;
+            font-size: 15px;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        }
+        .link-btn:hover {
+            background: #38bdf8;
+            color: #0f172a;
+            transform: translateY(-2px);
+        }
+        .instapay {
+            background: #6366f1;
+            color: white;
+        }
+        .instapay:hover {
+            background: #818cf8;
+            color: white;
+        }
+        .whatsapp {
+            background: #25d366;
+            color: white;
+        }
+        .whatsapp:hover {
+            background: #22bf5b;
+            color: white;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <h1>مرحباً بك معنا</h1>
+        <p>تواصل معنا أو ادفع بكل سهولة من مكانك</p>
+
+        <!-- InstaPay -->
+        <a href="https://ipn.eg/S/01201891765/instapay" class="link-btn instapay" target="_blank">
+            💳 الدفع الفوري (InstaPay)
+        </a>
+
+        <!-- WhatsApp -->
+        <a href="https://wa.me/201201891765" class="link-btn whatsapp" target="_blank">
+            💬 التواصل عبر واتساب
+        </a>
+
+        <!-- Facebook -->
+        <a href="https://www.facebook.com/share/1LSG5HQF2E/" class="link-btn" target="_blank">
+            📘 صفحتنا على فيسبوك
+        </a>
+    </div>
+
+</body>
+</html>
